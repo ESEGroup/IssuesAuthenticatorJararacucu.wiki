@@ -1,1 +1,1 @@
-## # Welcome to the Jararacucu Issues Authenticator project wiki!
+## Bem vindo à Wiki do projeto Issues Authenticator da equipe jararacuçu!

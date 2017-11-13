@@ -1,0 +1,3 @@
+* [Arquitetura do Projeto](https://github.com/ESEGroup/IssuesAuthenticatorJararacucu/blob/dev_Camilo/artifacts/Diagrams/Diagrams%20ASTA/ArquiteturaDoProjeto.asta)
+* [Diagrama de Casos de Uso](https://github.com/ESEGroup/IssuesAuthenticatorJararacucu/blob/dev_Camilo/artifacts/Diagrams/Diagrams%20ASTA/DiagramaDeCasosDeUso.asta)
+* [Diagrama de Classes](https://github.com/ESEGroup/IssuesAuthenticatorJararacucu/blob/dev_Camilo/artifacts/Diagrams/Diagrams%20ASTA/DiagramaDeClasses.asta)
